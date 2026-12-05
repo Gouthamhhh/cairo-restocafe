@@ -10,7 +10,7 @@
    - Muted Slate Text:    #4F6158 (Secondary descriptions)
    ========================================================================== */
 
-/* Reset & Box Sizing (Module 4.3 & 4.7) */
+/* Reset & Box Sizing */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -43,7 +43,7 @@ a {
 }
 
 /* ==========================================================================
-   STICKY NAVBAR & MOBILE HAMBURGER MENU (Module 4.14 & 5.2.1)
+   STICKY NAVBAR & MOBILE HAMBURGER MENU
    ========================================================================== */
 .site-header {
     position: sticky;
@@ -225,7 +225,7 @@ a {
 }
 
 /* ==========================================================================
-   CALL-TO-ACTION BUTTONS (Module 2.6)
+   CALL-TO-ACTION BUTTONS 
    ========================================================================== */
 .cta-group {
     display: flex;
@@ -298,7 +298,7 @@ a {
 }
 
 /* ==========================================================================
-   SECTIONS, CARDS & GRIDS (Module 5.2)
+   SECTIONS, CARDS & GRIDS
    ========================================================================== */
 .section-block {
     padding: 60px 0;
@@ -498,7 +498,7 @@ a {
 }
 
 /* ==========================================================================
-   MENU PAGE FILTER & TABLES (Module 3.17 & 4.8)
+   MENU PAGE FILTER & TABLES 
    ========================================================================== */
 .filter-bar {
     display: flex;
@@ -618,7 +618,7 @@ a {
 }
 
 /* ==========================================================================
-   CONTACT & RESERVATION FORM (Module 3.13 - 3.16)
+   CONTACT & RESERVATION FORM 
    ========================================================================== */
 .contact-grid {
     display: grid;
@@ -786,7 +786,7 @@ a {
 }
 
 /* ==========================================================================
-   MOBILE-FIRST MEDIA QUERIES (768px Tablet & 992px Desktop - Module 5.3)
+   MOBILE-FIRST MEDIA QUERIES (768px Tablet & 992px Desktop)
    ========================================================================== */
 @media (min-width: 768px) {
     .menu-toggle {
