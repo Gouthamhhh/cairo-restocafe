@@ -1,4 +1,4 @@
-// Wait for HTML document to fully load before running DOM scripts (Module 7.4)
+// Wait for HTML document to fully load before running DOM scripts 
 document.addEventListener("DOMContentLoaded", function () {
 
     // 1. Mobile Hamburger Menu Toggle (Module 7.2 & 7.3)
@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // 2. Interactive Menu Category Filter on menu.html (Module 6.6 & 7.2 - 7.4)
+    // 2. Interactive Menu Category Filter on menu.html 
     const filterButtons = document.querySelectorAll(".filter-btn");
     const menuCards = document.querySelectorAll(".menu-category-card");
 
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    // 3. Reservation & Inquiry Form Confirmation Message on contact.html (Module 7.3)
+    // 3. Reservation & Inquiry Form Confirmation Message on contact.html 
     const contactForm = document.getElementById("contact-form");
     const formFeedback = document.getElementById("form-feedback");
 
