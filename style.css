@@ -1,0 +1,845 @@
+/* ==========================================================================
+   CAIRO RESTOCAFE - EXTERNAL STYLESHEET (Module 4 & Module 5)
+   Color Palette (Matched directly to CAIRO's official logo & signage):
+   - Main Brand Green:    #25A56A (Logo emerald green)
+   - Dark Forest Green:   #14452F (High-contrast accent & footer)
+   - Soft Mint Tint:      #EAF7F0 (Subtle highlight surface)
+   - Crisp Pure White:    #FFFFFF (Card & surface background)
+   - Neutral Off-White:   #F5F9F7 (Page background)
+   - Dark Charcoal Text:  #1B2621 (High-readability body text)
+   - Muted Slate Text:    #4F6158 (Secondary descriptions)
+   ========================================================================== */
+
+/* Reset & Box Sizing (Module 4.3 & 4.7) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1B2621;
+    background-color: #F5F9F7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Consistent Layout Container (max-width: 1100px) */
+.container-box {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   STICKY NAVBAR & MOBILE HAMBURGER MENU (Module 4.14 & 5.2.1)
+   ========================================================================== */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #25A56A;
+    color: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(20, 69, 47, 0.15);
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 74px;
+    position: relative;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #FFFFFF;
+}
+
+.brand-logo img {
+    border-radius: 50%;
+    border: 2px solid #FFFFFF;
+    background-color: #25A56A;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.1;
+}
+
+.brand-tagline {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #EAF7F0;
+}
+
+/* Mobile Hamburger Toggle */
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    height: 3px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 2px;
+}
+
+/* Mobile Navigation Drawer */
+.main-nav {
+    display: none;
+    position: absolute;
+    top: 74px;
+    left: 0;
+    width: 100%;
+    background-color: #14452F;
+    padding: 16px 20px;
+}
+
+.main-nav.open {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    display: block;
+    color: #FFFFFF;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 6px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #FFFFFF;
+    color: #14452F;
+}
+
+/* ==========================================================================
+   HERO & PAGE BANNERS (Visual Hierarchy: Title 40-46px, Sub 24px, Body 16px)
+   ========================================================================== */
+.hero-section {
+    background-color: #EAF7F0;
+    padding: 48px 0;
+    border-bottom: 1px solid #D3ECE0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.badge-pill {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #14452F;
+    border: 1px solid #25A56A;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin-bottom: 16px;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #14452F;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    color: #2E3D36;
+    max-width: 54ch;
+    margin-bottom: 24px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(20, 69, 47, 0.14);
+}
+
+.page-banner {
+    background-color: #14452F;
+    color: #FFFFFF;
+    padding: 48px 0;
+    text-align: center;
+}
+
+.page-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    font-size: 16px;
+    color: #EAF7F0;
+    max-width: 55ch;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   CALL-TO-ACTION BUTTONS (Module 2.6)
+   ========================================================================== */
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn-primary-cta {
+    display: inline-block;
+    background-color: #25A56A;
+    color: #FFFFFF;
+    font-weight: 600;
+    padding: 14px 26px;
+    border-radius: 8px;
+    border: 2px solid #25A56A;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-primary-cta:hover {
+    background-color: #14452F;
+    border-color: #14452F;
+    color: #FFFFFF;
+}
+
+.btn-secondary-cta {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #14452F;
+    font-weight: 600;
+    padding: 14px 26px;
+    border-radius: 8px;
+    border: 2px solid #14452F;
+    text-align: center;
+}
+
+.btn-secondary-cta:hover {
+    background-color: #14452F;
+    color: #FFFFFF;
+}
+
+.btn-white-cta {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #14452F;
+    font-weight: 600;
+    padding: 14px 26px;
+    border-radius: 8px;
+    border: 2px solid #FFFFFF;
+}
+
+.btn-white-cta:hover {
+    background-color: #EAF7F0;
+    color: #14452F;
+}
+
+.btn-outline-white {
+    display: inline-block;
+    background-color: transparent;
+    color: #FFFFFF;
+    font-weight: 600;
+    padding: 14px 26px;
+    border-radius: 8px;
+    border: 2px solid #FFFFFF;
+}
+
+.btn-outline-white:hover {
+    background-color: #FFFFFF;
+    color: #14452F;
+}
+
+/* ==========================================================================
+   SECTIONS, CARDS & GRIDS (Module 5.2)
+   ========================================================================== */
+.section-block {
+    padding: 60px 0;
+}
+
+.bg-white {
+    background-color: #FFFFFF;
+}
+
+.section-label {
+    display: inline-block;
+    color: #25A56A;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.section-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #14452F;
+    margin-bottom: 14px;
+}
+
+.section-header-center {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.section-desc {
+    color: #4F6158;
+    max-width: 55ch;
+    margin: 0 auto;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.about-text p {
+    margin-bottom: 14px;
+    max-width: 58ch;
+}
+
+.rounded-img {
+    border-radius: 12px;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.rating-highlight {
+    background-color: #EAF7F0;
+    border-left: 4px solid #25A56A;
+    padding: 14px 18px;
+    border-radius: 6px;
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.rating-highlight strong {
+    color: #14452F;
+    font-size: 17px;
+}
+
+.rating-highlight span {
+    font-size: 14px;
+    color: #2E3D36;
+}
+
+/* 3-Column Card Grid */
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.menu-card,
+.review-card {
+    background-color: #FFFFFF;
+    border: 1px solid #DCECE3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(20, 69, 47, 0.06);
+}
+
+.menu-card:hover,
+.review-card:hover {
+    border-color: #25A56A;
+    box-shadow: 0 10px 22px rgba(20, 69, 47, 0.12);
+}
+
+.card-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #14452F;
+    margin: 0;
+}
+
+.price-tag {
+    background-color: #EAF7F0;
+    color: #14452F;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.card-text {
+    font-size: 15px;
+    color: #4F6158;
+    margin: 0;
+}
+
+.center-action {
+    text-align: center;
+    margin-top: 32px;
+}
+
+/* Testimonials */
+.review-card {
+    padding: 24px;
+    background-color: #F5F9F7;
+}
+
+.review-stars {
+    color: #25A56A;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.review-quote {
+    font-size: 15px;
+    color: #1B2621;
+    margin-bottom: 14px;
+}
+
+.review-author {
+    font-weight: 600;
+    color: #14452F;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* CTA Banner */
+.cta-banner {
+    background-color: #25A56A;
+    color: #FFFFFF;
+    padding: 44px 0;
+}
+
+.banner-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.banner-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.banner-sub {
+    color: #EAF7F0;
+    margin: 0;
+}
+
+/* ==========================================================================
+   MENU PAGE FILTER & TABLES (Module 3.17 & 4.8)
+   ========================================================================== */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.filter-btn {
+    background-color: #FFFFFF;
+    color: #14452F;
+    border: 2px solid #25A56A;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #25A56A;
+    color: #FFFFFF;
+}
+
+.menu-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.menu-category-card {
+    background-color: #FFFFFF;
+    border: 1px solid #DCECE3;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(20, 69, 47, 0.05);
+}
+
+.menu-category-card.hidden-item {
+    display: none;
+}
+
+.category-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    color: #14452F;
+    border-bottom: 2px solid #25A56A;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.menu-table th {
+    text-align: left;
+    background-color: #EAF7F0;
+    color: #14452F;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.menu-table td {
+    padding: 12px;
+    border-bottom: 1px solid #EAF7F0;
+    font-size: 15px;
+}
+
+.price-cell {
+    font-weight: 600;
+    color: #25A56A;
+    white-space: nowrap;
+}
+
+/* ==========================================================================
+   GALLERY PAGE GRID
+   ========================================================================== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.gallery-item {
+    background-color: #FFFFFF;
+    border: 1px solid #DCECE3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(20, 69, 47, 0.06);
+}
+
+.gallery-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery-caption {
+    padding: 16px 20px;
+}
+
+.gallery-caption h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #14452F;
+    margin-bottom: 6px;
+}
+
+.gallery-caption p {
+    font-size: 14px;
+    color: #4F6158;
+    margin: 0;
+}
+
+/* ==========================================================================
+   CONTACT & RESERVATION FORM (Module 3.13 - 3.16)
+   ========================================================================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.contact-info-card,
+.contact-form-card {
+    background-color: #FFFFFF;
+    border: 1px solid #DCECE3;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.info-intro {
+    color: #4F6158;
+    margin-bottom: 20px;
+}
+
+.detail-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.detail-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #EAF7F0;
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-list strong {
+    color: #14452F;
+    font-size: 14px;
+}
+
+.detail-list a {
+    color: #25A56A;
+    font-weight: 600;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label,
+.radio-group-label {
+    display: block;
+    font-weight: 600;
+    color: #14452F;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"] {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #B7D8C7;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.radio-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding-top: 4px;
+}
+
+.radio-label {
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.full-width-btn {
+    width: 100%;
+}
+
+.form-feedback {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 8px;
+    display: none;
+    font-weight: 500;
+}
+
+.form-feedback.success {
+    display: block;
+    background-color: #EAF7F0;
+    color: #14452F;
+    border: 1px solid #25A56A;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.site-footer {
+    background-color: #14452F;
+    color: #FFFFFF;
+    padding-top: 48px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 36px;
+}
+
+.footer-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer-tagline {
+    color: #D3ECE0;
+    font-size: 14px;
+    max-width: 38ch;
+}
+
+.footer-heading {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+}
+
+.footer-links,
+.footer-contact {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #D3ECE0;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #0E3322;
+    text-align: center;
+    padding: 16px 20px;
+    font-size: 13px;
+    color: #B7D8C7;
+}
+
+/* ==========================================================================
+   MOBILE-FIRST MEDIA QUERIES (768px Tablet & 992px Desktop - Module 5.3)
+   ========================================================================== */
+@media (min-width: 768px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: block;
+        position: static;
+        width: auto;
+        background-color: transparent;
+        padding: 0;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 8px;
+    }
+
+    .hero-title {
+        font-size: 46px;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner-flex {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1.2fr;
+    }
+}
+
+@media (min-width: 992px) {
+    .menu-grid-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

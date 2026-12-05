@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu &amp; Prices | CAIRO Restocafe Anchal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container-box nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <img src="images/cairo-logo.png" alt="CAIRO Restocafe Barista Logo" width="44" height="44">
+                <div class="brand-text">
+                    <span class="brand-name">CAIRO</span>
+                    <span class="brand-tagline">ELEVATE YOUR SENSE</span>
+                </div>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container-box">
+                <span class="badge-pill">Fresh &amp; Economical</span>
+                <h1 class="page-title">Our Complete Menu</h1>
+                <p class="page-subtitle">Prepared fresh to order from 3:30 PM to 12:30 AM at Anchal Bypass.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container-box">
+                <!-- Interactive Category Filter Buttons (Module 7.4) -->
+                <div class="filter-bar" id="menu-filter-bar">
+                    <button type="button" class="filter-btn active" data-category="all">All Items</button>
+                    <button type="button" class="filter-btn" data-category="broasted">Broasted</button>
+                    <button type="button" class="filter-btn" data-category="momos">Momos</button>
+                    <button type="button" class="filter-btn" data-category="burgers">Burgers</button>
+                    <button type="button" class="filter-btn" data-category="wraps">Sandwiches &amp; Wraps</button>
+                    <button type="button" class="filter-btn" data-category="fries">Fries &amp; Drinks</button>
+                </div>
+
+                <!-- Structured Menu Tables (Module 3.17) -->
+                <div class="menu-grid-layout">
+
+                    <!-- Category 1: Broasted Chicken -->
+                    <article class="menu-category-card" data-category="broasted">
+                        <h2 class="category-title">Broasted Chicken Meals</h2>
+                        <table class="menu-table">
+                            <thead>
+                                <tr>
+                                    <th>Meal / Item</th>
+                                    <th>Includes</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>2 pcs. Dinner Meal</td>
+                                    <td>1 Bun + 1 Mayo + 1 Ketchup</td>
+                                    <td class="price-cell">&#8377;139</td>
+                                </tr>
+                                <tr>
+                                    <td>3 pcs. Wow Meal</td>
+                                    <td>2 Bun + 2 Mayo + 2 Ketchup</td>
+                                    <td class="price-cell">&#8377;219</td>
+                                </tr>
+                                <tr>
+                                    <td>4 pcs. Couple Meal</td>
+                                    <td>2 Bun + 2 Mayo + 2 Ketchup</td>
+                                    <td class="price-cell">&#8377;309</td>
+                                </tr>
+                                <tr>
+                                    <td>6 pcs. Box Meal</td>
+                                    <td>3 Bun + 3 Mayo + 3 Ketchup</td>
+                                    <td class="price-cell">&#8377;439</td>
+                                </tr>
+                                <tr>
+                                    <td>8 pcs. Family Meal</td>
+                                    <td>4 Bun + 3 Mayo + 3 Ketchup</td>
+                                    <td class="price-cell">&#8377;529</td>
+                                </tr>
+                                <tr>
+                                    <td>12 pcs. Party Meal</td>
+                                    <td>6 Bun + 4 Mayo + 4 Ketchup</td>
+                                    <td class="price-cell">&#8377;759</td>
+                                </tr>
+                                <tr>
+                                    <td>15 pcs. Jumbo Meal</td>
+                                    <td>7 Bun + 6 Mayo + 6 Ketchup</td>
+                                    <td class="price-cell">&#8377;959</td>
+                                </tr>
+                                <tr>
+                                    <td>18 pcs. Super Meal</td>
+                                    <td>9 Bun + 8 Mayo + 8 Ketchup</td>
+                                    <td class="price-cell">&#8377;1169</td>
+                                </tr>
+                                <tr>
+                                    <td>Single Piece Chicken</td>
+                                    <td>Add-on piece</td>
+                                    <td class="price-cell">&#8377;70</td>
+                                </tr>
+                                <tr>
+                                    <td>Choice Piece Chicken</td>
+                                    <td>Preferred cut add-on</td>
+                                    <td class="price-cell">&#8377;80</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <!-- Category 2: Momos -->
+                    <article class="menu-category-card" data-category="momos">
+                        <h2 class="category-title">Momos (Chicken &amp; Veg)</h2>
+                        <table class="menu-table">
+                            <thead>
+                                <tr>
+                                    <th>Variety</th>
+                                    <th>Type</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Chicken Schezwan</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;89</td>
+                                </tr>
+                                <tr>
+                                    <td>Butter Masala</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;99</td>
+                                </tr>
+                                <tr>
+                                    <td>Afgan Malai</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;119</td>
+                                </tr>
+                                <tr>
+                                    <td>Chicken Peri Peri</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;90</td>
+                                </tr>
+                                <tr>
+                                    <td>Mixed Platter</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;129</td>
+                                </tr>
+                                <tr>
+                                    <td>Veg Classic</td>
+                                    <td>Veg</td>
+                                    <td class="price-cell">&#8377;69</td>
+                                </tr>
+                                <tr>
+                                    <td>Veg Schezwan</td>
+                                    <td>Veg</td>
+                                    <td class="price-cell">&#8377;79</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <!-- Category 3: Burgers -->
+                    <article class="menu-category-card" data-category="burgers">
+                        <h2 class="category-title">Burgers</h2>
+                        <table class="menu-table">
+                            <thead>
+                                <tr>
+                                    <th>Burger</th>
+                                    <th>Type</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Yummy Zinger</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;89</td>
+                                </tr>
+                                <tr>
+                                    <td>Classic Patty</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;99</td>
+                                </tr>
+                                <tr>
+                                    <td>Zinger Cheesy</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;109</td>
+                                </tr>
+                                <tr>
+                                    <td>Hamburger</td>
+                                    <td>Non-Veg</td>
+                                    <td class="price-cell">&#8377;130</td>
+                                </tr>
+                                <tr>
+                                    <td>Veg Classic</td>
+                                    <td>Veg</td>
+                                    <td class="price-cell">&#8377;69</td>
+                                </tr>
+                                <tr>
+                                    <td>Veg Cheesy</td>
+                                    <td>Veg</td>
+                                    <td class="price-cell">&#8377;80</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <!-- Category 4: Sandwiches & Wraps -->
+                    <article class="menu-category-card" data-category="wraps">
+                        <h2 class="category-title">Sandwiches &amp; Wraps</h2>
+                        <table class="menu-table">
+                            <thead>
+                                <tr>
+                                    <th>Item</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Cheesy Bread</td>
+                                    <td>Sandwich</td>
+                                    <td class="price-cell">&#8377;79</td>
+                                </tr>
+                                <tr>
+                                    <td>Cheesy Spread</td>
+                                    <td>Sandwich</td>
+                                    <td class="price-cell">&#8377;119</td>
+                                </tr>
+                                <tr>
+                                    <td>Zinger Wrap</td>
+                                    <td>Wrap</td>
+                                    <td class="price-cell">&#8377;89</td>
+                                </tr>
+                                <tr>
+                                    <td>Zinger Cheesy Wrap</td>
+                                    <td>Wrap</td>
+                                    <td class="price-cell">&#8377;99</td>
+                                </tr>
+                                <tr>
+                                    <td>Mexican Cheesy Wrap</td>
+                                    <td>Wrap</td>
+                                    <td class="price-cell">&#8377;109</td>
+                                </tr>
+                                <tr>
+                                    <td>Turkish Wrap</td>
+                                    <td>Wrap</td>
+                                    <td class="price-cell">&#8377;129</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <!-- Category 5: Fries & Beverages -->
+                    <article class="menu-category-card" data-category="fries">
+                        <h2 class="category-title">Fries, Sides &amp; Cafe Specials</h2>
+                        <table class="menu-table">
+                            <thead>
+                                <tr>
+                                    <th>Item</th>
+                                    <th>Details</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Fries Medium</td>
+                                    <td>Crispy salted fries</td>
+                                    <td class="price-cell">&#8377;50</td>
+                                </tr>
+                                <tr>
+                                    <td>Fries Large</td>
+                                    <td>Sharing portion</td>
+                                    <td class="price-cell">&#8377;70</td>
+                                </tr>
+                                <tr>
+                                    <td>Peri Peri Fries</td>
+                                    <td>Spiced seasoning</td>
+                                    <td class="price-cell">&#8377;80</td>
+                                </tr>
+                                <tr>
+                                    <td>Cheese Stick</td>
+                                    <td>Melted cheese snack</td>
+                                    <td class="price-cell">&#8377;80</td>
+                                </tr>
+                                <tr>
+                                    <td>Chinese Specials</td>
+                                    <td>Available daily</td>
+                                    <td class="price-cell">&#8377;150-300</td>
+                                </tr>
+                                <tr>
+                                    <td>Bubble Tea &amp; Shakes</td>
+                                    <td>Multiple flavors</td>
+                                    <td class="price-cell">&#8377;130-200</td>
+                                </tr>
+                                <tr>
+                                    <td>Falooda, Mojitos &amp; Tea</td>
+                                    <td>Hot &amp; cold beverages</td>
+                                    <td class="price-cell">&#8377;50-250</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="container-box banner-flex">
+                <div>
+                    <h2 class="banner-title">Ready to Order or Reserve a Table?</h2>
+                    <p class="banner-sub">Message us directly on WhatsApp or call ahead for quick pickup.</p>
+                </div>
+                <div class="cta-group">
+                    <a href="https://wa.me/917356265599" target="_blank" rel="noopener" class="btn-white-cta">Order on WhatsApp</a>
+                    <a href="tel:7356265599" class="btn-outline-white">Call 7356265599</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-box footer-grid">
+            <div>
+                <h3 class="footer-brand">CAIRO</h3>
+                <p class="footer-tagline">Elevate Your Sense. A peaceful restocafe at Anchal Bypass serving fresh food, snacks, and drinks till 12:30 AM.</p>
+            </div>
+            <div>
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu &amp; Prices</a></li>
+                    <li><a href="gallery.html">Photo Gallery</a></li>
+                    <li><a href="contact.html">Reservations &amp; Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-heading">Contact &amp; Hours</h4>
+                <ul class="footer-contact">
+                    <li>Anchal Bypass, Anchal (Kollam)</li>
+                    <li>Hours: 3:30 PM &ndash; 12:30 AM</li>
+                    <li>Phone / WhatsApp: <a href="tel:7356265599">7356265599</a></li>
+                    <li>Instagram: <a href="https://www.instagram.com/__cafe_cairo__/?hl=en" target="_blank" rel="noopener">@__cafe_cairo__</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CAIRO Restocafe, Anchal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

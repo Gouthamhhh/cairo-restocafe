@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery | CAIRO Restocafe Anchal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container-box nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <img src="images/cairo-logo.png" alt="CAIRO Restocafe Barista Logo" width="44" height="44">
+                <div class="brand-text">
+                    <span class="brand-name">CAIRO</span>
+                    <span class="brand-tagline">ELEVATE YOUR SENSE</span>
+                </div>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container-box">
+                <span class="badge-pill">Food, Drinks &amp; Ambience</span>
+                <h1 class="page-title">Inside CAIRO</h1>
+                <p class="page-subtitle">A glimpse of our signature dishes, refreshing drinks, and calm evening seating.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container-box">
+                <div class="gallery-grid">
+                    <article class="gallery-item">
+                        <img src="images/cafe-evening.jpg" alt="Evening lantern-lit outdoor seating area with guests at CAIRO Restocafe" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Calm Evening Ambience</h3>
+                            <p>Peaceful outdoor seating surrounded by greenery and warm lanterns.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/loaded-fries.jpg" alt="Bowl of melted cheesy loaded fries served on a black tray" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Cheesy Loaded Fries</h3>
+                            <p>Crispy golden fries topped with rich melted cheese sauce.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/sesame-momos.jpg" alt="Six pan-seared sesame glazed momos on a long black plate" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Sesame Glazed Momos</h3>
+                            <p>Freshly prepared momos tossed in savory sauce and toasted sesame.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/bubble-tea.jpg" alt="Chilled caramel bubble tea in a glass with tapioca pearls" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Signature Bubble Tea</h3>
+                            <p>Chilled creamy bubble tea with chewy tapioca pearls.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/signature-tea.jpg" alt="Three glasses of infused herbal tea in front of the glowing CAIRO sign" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Infused Specialty Teas</h3>
+                            <p>Hot aromatic tea served in signature CAIRO glasses.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/loaded-fries-2.jpg" alt="Loaded fries garnished with diced tomatoes, capsicum, and black olives" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Loaded Fries Platter</h3>
+                            <p>Topped with fresh vegetables, olives, and house sauces.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/cairo-signboard.jpg" alt="Illuminated green CAIRO street sign at Anchal Bypass" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Anchal Bypass Landmark</h3>
+                            <p>Easy to spot along Anchal Bypass every evening until 12:30 AM.</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item">
+                        <img src="images/cairo-logo.png" alt="Official emerald green CAIRO logo with line-art barista" class="gallery-img">
+                        <div class="gallery-caption">
+                            <h3>Elevate Your Sense</h3>
+                            <p>Our signature barista emblem representing craft and hospitality.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="container-box banner-flex">
+                <div>
+                    <h2 class="banner-title">Follow Our Daily Specials on Instagram</h2>
+                    <p class="banner-sub">Tag us in your stories at @__cafe_cairo__</p>
+                </div>
+                <div class="cta-group">
+                    <a href="https://www.instagram.com/__cafe_cairo__/?hl=en" target="_blank" rel="noopener" class="btn-white-cta">Visit Instagram</a>
+                    <a href="contact.html" class="btn-outline-white">Book a Table</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-box footer-grid">
+            <div>
+                <h3 class="footer-brand">CAIRO</h3>
+                <p class="footer-tagline">Elevate Your Sense. A peaceful restocafe at Anchal Bypass serving fresh food, snacks, and drinks till 12:30 AM.</p>
+            </div>
+            <div>
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu &amp; Prices</a></li>
+                    <li><a href="gallery.html">Photo Gallery</a></li>
+                    <li><a href="contact.html">Reservations &amp; Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-heading">Contact &amp; Hours</h4>
+                <ul class="footer-contact">
+                    <li>Anchal Bypass, Anchal (Kollam)</li>
+                    <li>Hours: 3:30 PM &ndash; 12:30 AM</li>
+                    <li>Phone / WhatsApp: <a href="tel:7356265599">7356265599</a></li>
+                    <li>Instagram: <a href="https://www.instagram.com/__cafe_cairo__/?hl=en" target="_blank" rel="noopener">@__cafe_cairo__</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CAIRO Restocafe, Anchal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

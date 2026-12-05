@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Reservations | CAIRO Restocafe Anchal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container-box nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <img src="images/cairo-logo.png" alt="CAIRO Restocafe Barista Logo" width="44" height="44">
+                <div class="brand-text">
+                    <span class="brand-name">CAIRO</span>
+                    <span class="brand-tagline">ELEVATE YOUR SENSE</span>
+                </div>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container-box">
+                <span class="badge-pill">We Are Open Till 12:30 AM</span>
+                <h1 class="page-title">Reserve a Table or Send an Inquiry</h1>
+                <p class="page-subtitle">Planning a group hangout or late-night snack run? Reach out to us below.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="container-box contact-grid">
+                <!-- Left Column: Business Contact Details -->
+                <div class="contact-info-card">
+                    <h2 class="category-title">Visit CAIRO Restocafe</h2>
+                    <p class="info-intro">Drop by for a peaceful evening coffee, broasted chicken meal, or fresh snacks with friends and family.</p>
+
+                    <ul class="detail-list">
+                        <li>
+                            <strong>Location:</strong>
+                            <span>Anchal Bypass, Anchal, Kollam District, Kerala</span>
+                        </li>
+                        <li>
+                            <strong>Opening Hours:</strong>
+                            <span>Daily: 3:30 PM &ndash; 12:30 AM</span>
+                        </li>
+                        <li>
+                            <strong>Phone &amp; WhatsApp:</strong>
+                            <span><a href="tel:7356265599">7356265599</a></span>
+                        </li>
+                        <li>
+                            <strong>Instagram:</strong>
+                            <span><a href="https://www.instagram.com/__cafe_cairo__/?hl=en" target="_blank" rel="noopener">@__cafe_cairo__</a></span>
+                        </li>
+                    </ul>
+
+                    <div class="contact-buttons">
+                        <a href="https://wa.me/917356265599" target="_blank" rel="noopener" class="btn-primary-cta">Chat on WhatsApp</a>
+                        <a href="tel:7356265599" class="btn-secondary-cta">Call Now</a>
+                        <a href="https://www.google.com/maps/place/cairo+anchal/data=!4m2!3m1!1s0x3b05df001644ff23:0x261557db771dd768?sa=X&ved=1t:242&ictx=111" target="_blank" rel="noopener" class="btn-secondary-cta">Open in Google Maps</a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Reservation & Inquiry Form (Module 3.13 - 3.16) -->
+                <div class="contact-form-card">
+                    <h2 class="category-title">Table Reservation / Inquiry Form</h2>
+                    <!-- Note: Uses mailto fallback; can be replaced with a Google Form or Formspree action URL -->
+                    <form id="contact-form" action="mailto:cairoanchal@example.com" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="guest-name">Your Full Name *</label>
+                            <input type="text" id="guest-name" name="guestName" required minlength="2" maxlength="60" placeholder="Enter your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guest-phone">Phone / WhatsApp Number *</label>
+                            <input type="text" id="guest-phone" name="guestPhone" required minlength="10" maxlength="15" placeholder="e.g. 9876543210">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guest-count">Number of Guests *</label>
+                            <input type="number" id="guest-count" name="guestCount" required value="2">
+                        </div>
+
+                        <div class="form-group">
+                            <span class="radio-group-label">Request Type *</span>
+                            <div class="radio-options">
+                                <label class="radio-label">
+                                    <input type="radio" name="requestType" value="Table Reservation" checked> Table Reservation
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="requestType" value="General Inquiry"> General Inquiry
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guest-notes">Preferred Time &amp; Notes *</label>
+                            <input type="text" id="guest-notes" name="guestNotes" required minlength="4" maxlength="150" placeholder="e.g. Tonight at 8:30 PM, outdoor table">
+                        </div>
+
+                        <button type="submit" class="btn-primary-cta full-width-btn">Submit Request</button>
+                    </form>
+
+                    <!-- Feedback box updated by script.js -->
+                    <div id="form-feedback" class="form-feedback"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-box footer-grid">
+            <div>
+                <h3 class="footer-brand">CAIRO</h3>
+                <p class="footer-tagline">Elevate Your Sense. A peaceful restocafe at Anchal Bypass serving fresh food, snacks, and drinks till 12:30 AM.</p>
+            </div>
+            <div>
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu &amp; Prices</a></li>
+                    <li><a href="gallery.html">Photo Gallery</a></li>
+                    <li><a href="contact.html">Reservations &amp; Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-heading">Contact &amp; Hours</h4>
+                <ul class="footer-contact">
+                    <li>Anchal Bypass, Anchal (Kollam)</li>
+                    <li>Hours: 3:30 PM &ndash; 12:30 AM</li>
+                    <li>Phone / WhatsApp: <a href="tel:7356265599">7356265599</a></li>
+                    <li>Instagram: <a href="https://www.instagram.com/__cafe_cairo__/?hl=en" target="_blank" rel="noopener">@__cafe_cairo__</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CAIRO Restocafe, Anchal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
