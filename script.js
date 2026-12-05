@@ -1,7 +1,7 @@
 // Wait for HTML document to fully load before running DOM scripts 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // 1. Mobile Hamburger Menu Toggle (Module 7.2 & 7.3)
+    // 1. Mobile Hamburger Menu Toggle 
     const menuToggle = document.getElementById("menu-toggle");
     const mainNav = document.getElementById("main-nav");
 
